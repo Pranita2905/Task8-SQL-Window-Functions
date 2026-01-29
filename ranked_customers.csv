@@ -1,0 +1,299 @@
+region,customer_name,total_sales,row_num
+Africa,"Sanjit Jacobs",968,1
+Africa,"Bryan Davis",952,2
+Africa,"Michelle Arnett",922,3
+Africa,"John Huston",885,4
+Africa,"Roger Demir",832,5
+Africa,"Eric Murdock",813,6
+Africa,"Charles Sheldon",746,7
+Africa,"Anna HÃ¤berlin",609,8
+Africa,"Patrick Gardner",459,9
+Africa,"Nat Carroll",455,10
+Africa,"Toby Braunhardt",408,11
+Africa,"Kelly Williams",381,12
+Africa,"Tiffany House",309,13
+Africa,"Stewart Visinsky",301,14
+Africa,"Sally Hughsby",285,15
+Africa,"David Philippe",284,16
+Africa,"Jasper Cacioppo",259,17
+Africa,"Tom Stivers",231,18
+Africa,"David Kendrick",206,19
+Africa,"Gary Hwang",152,20
+Africa,"Steve Nguyen",136,21
+Africa,"Jason Klamczynski",95,22
+Africa,"Toby Carlisle",93,23
+Africa,"Liz Pelletier",93,24
+Africa,"Alyssa Crouse",91,25
+Africa,"Jack Garza",81,26
+Africa,"Mick Brown",79,27
+Africa,"Todd Sumrall",76,28
+Africa,"Shaun Chance",69,29
+Africa,"Randy Bradley",61,30
+Africa,"Brad Thomas",45,31
+Africa,"Nona Balk",44,32
+Africa,"Greg Hansen",42,33
+Africa,"Grace Kelly",28,34
+Africa,"Dean Braden",25,35
+Africa,"Ricardo Sperren",17,36
+Africa,"Arthur Gainer",9,37
+Africa,"Shaun Weien",9,38
+Africa,"Ann Steele",7,39
+Africa,"Joe Elijah",5,40
+Africa,"Mary O'Rourke",3,41
+Canada,"Magdelene Morse",314,1
+Canada,"Michael Kennedy",16,2
+Caribbean,"Tom Prescott",1042,1
+Caribbean,"Laurel Beltran",442,2
+Caribbean,"Shui Tom",405,3
+Caribbean,"Ross Baird",265,4
+Caribbean,"Beth Thompson",186,5
+Caribbean,"Arthur Wiediger",115,6
+Caribbean,"Damala Kotsonis",115,7
+Caribbean,"Barry Weirich",35,8
+Caribbean,"Sue Ann Reed",18,9
+Central,"Roy Phan",1348,1
+Central,"Sharelle Roach",1150,2
+Central,"Darren Powers",1103,3
+Central,"Don Jones",1022,4
+Central,"Larry Tron",1018,5
+Central,"Alan Shonely",1000,6
+Central,"Aleksandra Gannaway",995,7
+Central,"Dave Poirier",904,8
+Central,"Bart Pistole",814,9
+Central,"Jennifer Patt",799,10
+Central,"Hunter Lopez",773,11
+Central,"Evan Henry",729,12
+Central,"Xylona Preis",691,13
+Central,"Ken Heidel",683,14
+Central,"Marc Harrigan",678,15
+Central,"Craig Leslie",652,16
+Central,"Ellis Ballard",627,17
+Central,"Christine Phan",602,18
+Central,"Edward Hooks",525,19
+Central,"Frank Olsen",516,20
+Central,"Ryan Crowe",495,21
+Central,"Dave Hallsten",493,22
+Central,"Bradley Drucker",469,23
+Central,"Christopher Martinez",447,24
+Central,"Nat Gilpin",413,25
+Central,"Susan MacKendrick",370,26
+Central,"Shahid Hopkins",324,27
+Central,"Michael Granlund",297,28
+Central,"Phillina Ober",289,29
+Central,"Greg Matthias",279,30
+Central,"Claudia Bergmann",267,31
+Central,"Carl Ludwig",259,32
+Central,"Chad McGuire",256,33
+Central,"Paul Lucas",241,34
+Central,"Mike Vittorini",241,35
+Central,"Clay Ludtke",213,36
+Central,"Guy Armstrong",203,37
+Central,"Stewart Visinsky",195,38
+Central,"Aimee Bixby",178,39
+Central,"Hunter Glantz",172,40
+Central,"Gene Hale",161,41
+Central,"Edward Becker",160,42
+Central,"Carol Adams",153,43
+Central,"Filia McAdams",153,44
+Central,"Mick Brown",152,45
+Central,"Dorothy Dickinson",149,46
+Central,"Arthur Prichep",140,47
+Central,"Meg O'Connel",124,48
+Central,"Vivek Sundaresam",87,49
+Central,"Darren Koutras",58,50
+Central,"Brad Thomas",57,51
+Central,"Melanie Seite",40,52
+Central,"Charles McCrossin",35,53
+Central,"Ionia McGrath",33,54
+Central,"George Bell",31,55
+Central,"Herbert Flentye",28,56
+Central,"Delfina Latchford",9,57
+Central,"Speros Goranitis",6,58
+Central,"Joy Smith",5,59
+"Central Asia","Patrick O'Donnell",370,1
+"Central Asia","Anna Andreadi",343,2
+"Central Asia","Dianna Vittorini",142,3
+"Central Asia","Nathan Mautz",79,4
+"Central Asia","Chuck Clark",59,5
+"Central Asia","Sung Pak",22,6
+"Central Asia","Michael Granlund",14,7
+East,"Delfina Latchford",300,1
+East,"Cyma Kinney",115,2
+East,"Chris Selesnick",65,3
+East,"Brendan Sweed",62,4
+East,"Michael Moore",40,5
+East,"Mick Brown",20,6
+East,"Seth Vernon",10,7
+EMEA,"Elpida Rittenbach",1559,1
+EMEA,"Muhammed MacIntyre",762,2
+EMEA,"Lindsay Williams",714,3
+EMEA,"Ann Blume",694,4
+EMEA,"Philisse Overcash",566,5
+EMEA,"Jay Fein",488,6
+EMEA,"Sally Hughsby",389,7
+EMEA,"Bruce Degenhardt",342,8
+EMEA,"Patrick O'Brill",310,9
+EMEA,"Bradley Talbott",256,10
+EMEA,"Ryan Akin",230,11
+EMEA,"Jas O'Carroll",202,12
+EMEA,"Harry Marie",200,13
+EMEA,"Lisa DeCherney",187,14
+EMEA,"Chuck Sachs",157,15
+EMEA,"Irene Maddox",141,16
+EMEA,"Anthony Witt",87,17
+EMEA,"Brendan Murry",77,18
+EMEA,"Annie Thurman",66,19
+EMEA,"Darrin Van Huff",61,20
+EMEA,"Nat Gilpin",52,21
+EMEA,"Corey Roper",43,22
+EMEA,"Julia Barnett",30,23
+EMEA,"Toby Braunhardt",27,24
+EMEA,"Ruben Dartt",21,25
+EMEA,"Janet Martin",15,26
+EMEA,"Beth Paige",14,27
+EMEA,"Justin MacKendrick",3,28
+North,"Liz Thompson",920,1
+North,"Thomas Seio",880,2
+North,"Dorothy Dickinson",854,3
+North,"Philip Fox",837,4
+North,"Maya Herman",389,5
+North,"Suzanne McNair",372,6
+North,"Quincy Jones",327,7
+North,"Anthony Garverick",290,8
+North,"Yoseph Carroll",269,9
+North,"Greg Guthrie",206,10
+North,"Ben Wallace",201,11
+North,"Alejandro Ballentine",196,12
+North,"Jill Matthias",162,13
+North,"Michael Moore",153,14
+North,"Neola Schneider",146,15
+North,"Paul MacIntyre",130,16
+North,"Ted Butterfield",106,17
+North,"Roy Collins",103,18
+North,"Max Ludwig",91,19
+North,"Eugene Moren",45,20
+North,"Grant Thornton",44,21
+North,"Peter BÃ¼hler",34,22
+North,"Bart Pistole",32,23
+North,"Stuart Calhoun",31,24
+North,"Richard Bierner",26,25
+North,"Shirley Daniels",17,26
+"North Asia","Erin Smith",1636,1
+"North Asia","Daniel Raglin",511,2
+"North Asia","Carol Adams",508,3
+"North Asia","Toby Gnade",401,4
+"North Asia","Kean Nguyen",367,5
+"North Asia","David Kendrick",352,6
+"North Asia","Duane Benoit",345,7
+"North Asia","Sarah Foster",164,8
+"North Asia","Stephanie Phelps",163,9
+"North Asia","Deborah Brumfield",131,10
+"North Asia","Patrick O'Donnell",100,11
+"North Asia","Luke Weiss",98,12
+"North Asia","Bart Pistole",97,13
+"North Asia","Shaun Weien",49,14
+"North Asia","Khloe Miller",31,15
+"North Asia","Theresa Swint",30,16
+"North Asia","Bradley Drucker",27,17
+"North Asia","Michelle Ellison",9,18
+Oceania,"Christopher Conant",1325,1
+Oceania,"Luke Schmidt",1213,2
+Oceania,"Ken Lonsdale",1209,3
+Oceania,"Katrina Bavinger",1196,4
+Oceania,"Jill Matthias",779,5
+Oceania,"Jocasta Rupert",532,6
+Oceania,"Troy Staebel",322,7
+Oceania,"Kean Nguyen",312,8
+Oceania,"Joseph Holt",289,9
+Oceania,"Scott Williamson",285,10
+Oceania,"Dan Lawera",192,11
+Oceania,"Harold Engle",162,12
+Oceania,"Toby Ritter",139,13
+Oceania,"Erica Hernandez",137,14
+Oceania,"Tanja Norvell",115,15
+Oceania,"Lena Creighton",111,16
+Oceania,"Sung Shariari",66,17
+Oceania,"Vivian Mathis",37,18
+Oceania,"Duane Noonan",34,19
+Oceania,"Tamara Willingham",19,20
+Oceania,"Cari Sayre",16,21
+South,"Maria Etezadi",1801,1
+South,"Paul Stevenson",1768,2
+South,"Chris Selesnick",1288,3
+South,"Ken Lonsdale",1168,4
+South,"Shirley Daniels",908,5
+South,"Resi PÃ¶lking",862,6
+South,"Michelle Ellison",841,7
+South,"Hunter Lopez",792,8
+South,"Hallie Redmond",654,9
+South,"Ed Braxton",625,10
+South,"Allen Rosenblatt",570,11
+South,"Natalie DeCherney",546,12
+South,"Jocasta Rupert",425,13
+South,"Dorothy Dickinson",370,14
+South,"Michael Paige",328,15
+South,"Neil Ducich",322,16
+South,"Shirley Jackson",292,17
+South,"Natalie Fritzler",251,18
+South,"Eric Barreto",199,19
+South,"Matt Abelman",193,20
+South,"Steve Nguyen",190,21
+South,"Erica Hackney",150,22
+South,"Russell Applegate",149,23
+South,"Shaun Weien",110,24
+South,"Michael Dominguez",108,25
+South,"Ralph Ritter",78,26
+South,"Beth Thompson",74,27
+South,"Muhammed MacIntyre",67,28
+South,"Anthony Jacobs",55,29
+South,"Kelly Williams",50,30
+South,"Ann Blume",48,31
+South,"Lori Olson",44,32
+South,"Vivek Gonzalez",38,33
+South,"Patrick O'Brill",32,34
+South,"Joni Sundaresam",28,35
+South,"James Lanier",26,36
+South,"Helen Andreada",26,37
+South,"Tom Boeckenhauer",25,38
+South,"Eric Murdock",22,39
+South,"Jack O'Briant",13,40
+"Southeast Asia","Maribeth Schnelling",1134,1
+"Southeast Asia","David Flashing",1081,2
+"Southeast Asia","Steve Carroll",775,3
+"Southeast Asia","Larry Blacks",555,4
+"Southeast Asia","Giulietta Dortch",483,5
+"Southeast Asia","Alejandro Grove",356,6
+"Southeast Asia","Heather Kirkland",334,7
+"Southeast Asia","Pauline Webber",330,8
+"Southeast Asia","Frank Olsen",305,9
+"Southeast Asia","Liz Thompson",252,10
+"Southeast Asia","Ed Braxton",240,11
+"Southeast Asia","Michael Paige",222,12
+"Southeast Asia","Sample Company A",219,13
+"Southeast Asia","Mick Crebagga",201,14
+"Southeast Asia","Dennis Pardue",193,15
+"Southeast Asia","Natalie Webber",185,16
+"Southeast Asia","Muhammed Yedwab",179,17
+"Southeast Asia","Christina Anderson",142,18
+"Southeast Asia","Chris McAfee",135,19
+"Southeast Asia","Robert Dilbeck",129,20
+"Southeast Asia","Brendan Dodson",113,21
+"Southeast Asia","Brosina Hoffman",91,22
+"Southeast Asia","Dennis Bolton",82,23
+"Southeast Asia","Adam Bellavance",18,24
+"Southeast Asia","Brian Dahlen",12,25
+"Southeast Asia","Mitch Webber",12,26
+West,"Ed Jacobs",426,1
+West,"Toby Swindell",378,2
+West,"Brian Dahlen",354,3
+West,"Liz Carlisle",291,4
+West,"Sanjit Chand",130,5
+West,"Tom Boeckenhauer",97,6
+West,"Deborah Brumfield",83,7
+West,"David Wiener",65,8
+West,"Ionia McGrath",40,9
+West,"Mark Van Huff",38,10
+West,"Lycoris Saunders",19,11
+West,"Mark Haberlin",17,12
+West,"Nathan Mautz",15,13
+West,"Cynthia Delaney",12,14
